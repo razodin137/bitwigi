@@ -1,0 +1,23 @@
+{
+  "name": "bitwigi",
+  "version": "0.1.0",
+  "description": "Build Bitwig Studio projects from JSON manifests over OSC.",
+  "license": "MIT",
+  "author": "razodin137",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "bitwigctl": "src/bitwigctl.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/razodin137/bitwigi.git"
+  },
+  "scripts": {
+    "test": "node --test",
+    "catalog": "node src/catalog.mjs",
+    "install-controller": "bash scripts/install-controller.sh"
+  }
+}

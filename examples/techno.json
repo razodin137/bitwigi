@@ -1,0 +1,43 @@
+{
+  "tempo": 132,
+  "scenes": 2,
+  "tracks": [
+    {
+      "name": "Kick",
+      "preset": "~/.BitwigStudio/installed-packages/5.0/Bitwig/Classic Drum Machines/Berlin 512 Kit.bwpreset",
+      "clips": [
+        {
+          "scene": 0,
+          "file": "~/.BitwigStudio/installed-packages/5.0/Bitwig/Classic Drum Machines/707 Back To 90s Beat 01 A.bwclip"
+        }
+      ]
+    },
+    {
+      "name": "Bass",
+      "preset": "~/.BitwigStudio/installed-packages/5.0/Bitwig/Analog Waves/Techno Stac Bass.bwpreset",
+      "clips": [
+        {
+          "scene": 0,
+          "midi": {
+            "lengthBeats": 8,
+            "stepSize": 0.5,
+            "notes": [
+              [0, 36, 110, 0.4],
+              [2, 36, 90, 0.4],
+              [4, 43, 100, 0.4],
+              [6, 36, 90, 0.4],
+              [8, 41, 100, 0.4],
+              [10, 36, 90, 0.4],
+              [12, 43, 100, 0.4],
+              [14, 39, 90, 0.4]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pad",
+      "preset": "~/.BitwigStudio/installed-packages/5.0/Bitwig/Analog Waves/Jupiter Pad.bwpreset"
+    }
+  ]
+}
